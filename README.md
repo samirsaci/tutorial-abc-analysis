@@ -46,3 +46,9 @@ Senior Supply Chain and Data Science consultant with international experience wo
 For **consulting or advising** on analytics and sustainable supply chain transformation, feel free to contact me via [Logigreen Consulting](https://www.logi-green.com/)
 
 Please have a look at my personal blog: [Personal Website](https://samirsaci.com)
+
+## Go further
+
+- **The same Pareto logic applied to a warehouse, with the code:** [Reduce Warehouse Space with the Pareto Principle using Python](https://www.samirsaci.com/reduce-warehouse-space-with-the-pareto-principle-using-python/?utm_source=github&utm_medium=readme&utm_campaign=tutorial-abc-analysis)
+- **Test what you learned:** the [Supply Science App](https://supply-science.com/?utm_source=github&utm_medium=readme&utm_campaign=tutorial-abc-analysis) has quizzes and video lessons on supply chain analytics, free and in the browser.
+- **100+ case studies with their source code:** [samirsaci.com](https://www.samirsaci.com/?utm_source=github&utm_medium=readme&utm_campaign=tutorial-abc-analysis)
